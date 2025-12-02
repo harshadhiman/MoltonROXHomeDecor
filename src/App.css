@@ -1,0 +1,9 @@
+marquee{
+    color:rgb(255, 215, 0);
+    background-color: black;
+    text-shadow: white;
+    font-family: "Raleway", arial, sans-serif;
+    
+    font-size: x-large;
+    height: 5vh;
+} 
